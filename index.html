@@ -849,8 +849,7 @@ window.__showOff=rm||!ok;if(window.__showOff)document.documentElement.classList.
     if (Math.abs(cur - before) < 0.000001 && !needsRender) { requestAnimationFrame(frame); return; }
     needsRender = false;
     if (cur > peak) peak = cur;
-    if (!done && cur > 0.995) finalize();
-    update(peak);
+    update(cur);
     renderer.render(scene, camera);
     requestAnimationFrame(frame);
   }
